@@ -1,0 +1,185 @@
+[
+  {
+    "id": "MER-25",
+    "kind": "claim",
+    "carrier": "Meridian",
+    "start": 20250101,
+    "end": 20251231,
+    "title": "Damage claims, 2025 edition",
+    "body": "Record visible damage on signed delivery paperwork and attach photographs. File within 30 calendar days after delivery. Delay alone does not qualify for this damage allowance.",
+    "days": 30
+  },
+  {
+    "id": "MER-26",
+    "kind": "claim",
+    "carrier": "Meridian",
+    "start": 20260101,
+    "end": 20991231,
+    "title": "Damage claims, 2026 edition",
+    "body": "File visible damage claims within 15 calendar days after delivery. A signed delivery exception and photographs are required. Mechanical delay alone does not establish cargo damage.",
+    "days": 15
+  },
+  {
+    "id": "DEC-26",
+    "kind": "claim",
+    "carrier": "Deccan",
+    "start": 20260101,
+    "end": 20991231,
+    "title": "Deccan loss and damage terms",
+    "body": "Submit documented damage within 10 calendar days after delivery. Include a photograph and signed delivery exception. Delay without physical damage is excluded.",
+    "days": 10
+  },
+  {
+    "id": "SOP-01",
+    "kind": "sop",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Breakdown handover",
+    "body": "Record the driver incident and last scan before arranging a transfer. Confirm pallet slots for the entire consignment and preserve the seal record at handover."
+  },
+  {
+    "id": "SOP-02",
+    "kind": "sop",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Capacity reservation",
+    "body": "Slots refer to unreserved pallet positions. Partial loads require a separate split order. Recheck positions immediately before booking."
+  },
+  {
+    "id": "SOP-03",
+    "kind": "sop",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Stale scans",
+    "body": "After six hours of scan silence, report the last confirmed place and time. Request a carrier trace before describing current location."
+  },
+  {
+    "id": "SOP-04",
+    "kind": "sop",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Visible damage intake",
+    "body": "Match the delivery exception to the incident record. Retain the receiver's signed receipt and photographs. Route uncertain evidence to the claims desk."
+  },
+  {
+    "id": "SOP-05",
+    "kind": "sop",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Flood disruption",
+    "body": "Confirm the road closure with dispatch and seek routes cleared for the vehicle class. Keep freight at the last safe transfer point until confirmed."
+  },
+  {
+    "id": "SOP-06",
+    "kind": "sop",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Missed receiving slot",
+    "body": "Ask the receiving dock to confirm another slot before quoting a revised appointment. Transit time savings do not guarantee a receiving slot."
+  },
+  {
+    "id": "SOP-07",
+    "kind": "sop",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Seal discrepancy",
+    "body": "Preserve the seal number and hold the load for inspection. Record the handover time and names before release."
+  },
+  {
+    "id": "SLA-01",
+    "kind": "sla",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Retail delivery appointments",
+    "body": "Use the order's promised timestamp as the delivery commitment. Only a confirmed replacement appointment changes that commitment."
+  },
+  {
+    "id": "SLA-02",
+    "kind": "sla",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Delay credits",
+    "body": "A service credit requires customer-specific terms and documented actual late delivery. A projected delay is insufficient to calculate compensation."
+  },
+  {
+    "id": "INS-01",
+    "kind": "insurance",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Physical loss cover",
+    "body": "Collect the invoice, signed delivery receipt and damage report before a survey. Coverage remains subject to survey findings."
+  },
+  {
+    "id": "INS-02",
+    "kind": "insurance",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Consequential loss",
+    "body": "Standard cover excludes lost sales caused solely by delay. Refer bespoke coverage questions to the insurance desk."
+  },
+  {
+    "id": "OPS-01",
+    "kind": "policy",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Operator authority",
+    "body": "An operator must review the route and incremental charge before booking an alternate vehicle. Capacity enquiries do not reserve space."
+  },
+  {
+    "id": "OPS-02",
+    "kind": "policy",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Cost quotation",
+    "body": "Quote incremental rupees as the fixed transfer fee plus the per-pallet handling rate multiplied by shipment pallet count."
+  },
+  {
+    "id": "OPS-03",
+    "kind": "policy",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Customer updates",
+    "body": "Include confirmed event references and the contractual appointment. Label any repair duration as an estimate."
+  },
+  {
+    "id": "HIST-01",
+    "kind": "history",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Axle failure at transfer depot",
+    "body": "A driver documented a broken axle. Dispatch booked an alternate truck after checking all pallets fit. A transfer receipt closed the exception."
+  },
+  {
+    "id": "HIST-02",
+    "kind": "history",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Crushed cartons at delivery",
+    "body": "A receiver marked two cartons damaged on the delivery receipt. The desk attached photographs and submitted the claim under the applicable edition."
+  },
+  {
+    "id": "HIST-03",
+    "kind": "history",
+    "carrier": "All",
+    "start": 20250101,
+    "end": 20991231,
+    "title": "Late scan upload",
+    "body": "A driver uploaded a delayed scan after connectivity returned. The desk had requested confirmation and later updated the customer using the new timestamp."
+  }
+]

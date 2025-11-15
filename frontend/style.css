@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {font-family:Inter,"Segoe UI",sans-serif;color:#203731;background:#f5f6f2}
+* {box-sizing:border-box}
+nav {display:flex;align-items:center;gap:20px;background:#173e35;color:white;padding:18px 4vw}
+nav strong {font-size:24px;letter-spacing:-1px}
+nav small {margin-left:auto;color:#d5e7dc}
+.workspace {display:grid;grid-template-columns:245px minmax(0,1fr);min-height:calc(100vh - 72px)}
+.queue {padding:30px 16px;background:#e9eee8;border-right:1px solid #cbd7ce}
+h2 {font-size:18px;font-weight:650;margin-bottom:18px}
+.queue button {display:block;background:transparent;color:inherit;text-align:left;width:100%;padding:14px;border-radius:8px;border:1px solid transparent}
+.queue .selected {background:white;border-color:#99b7a7}
+.queue span {display:block;font-size:13px;margin-top:6px}
+em {float:right;font-size:11px;font-style:normal;color:#375448}
+main {padding:34px clamp(16px,3vw,54px);min-width:0}
+header small,.approval small {letter-spacing:1.5px;font-size:11px;font-weight:700}
+h1 {font-size:clamp(26px,3vw,44px);font-weight:650;letter-spacing:-1.8px}
+h1 span {color:#799887}
+header p, .empty {color:#576b60}
+.layout {display:grid;grid-template-columns:minmax(0,1.8fr) minmax(210px,1fr);gap:18px;margin-top:25px;align-items:start}
+.panel {background:#fff;border:1px solid #d6ded6;border-radius:12px;padding:20px;margin-bottom:15px;overflow-wrap:anywhere}
+article,form,.report {border-top:1px solid #dae1da;margin-top:20px;padding-top:14px}
+h3 {font-size:17px;font-weight:700}
+h4,label {font-weight:650;font-size:14px;text-transform:capitalize}
+p,li {line-height:1.55;font-size:14px;white-space:pre-wrap}
+.report p, .report ul {margin:5px 0 12px}
+ol,ul {list-style:disc;padding-left:18px}
+ol li {margin:8px 0}
+textarea {display:block;width:100%;border:1px solid #adbeb2;border-radius:6px;padding:10px;margin:8px 0;min-height:74px}
+button {background:#22604e;color:white;border-radius:6px;padding:8px 14px;cursor:pointer}
+button:disabled {opacity:.5;cursor:default}
+button:focus-visible,summary:focus-visible {outline:3px solid #cd8b3e}
+.approval {margin-top:18px;padding:15px;background:#fff1d7;border-radius:8px}
+.approval button, form button {margin-right:8px}
+dl {margin:10px 0}
+dl div {display:flex;gap:16px;justify-content:space-between}
+dt {text-transform:capitalize}
+details {border-top:1px solid #dde6dd;padding:8px 0}
+summary {cursor:pointer;font-weight:600}
+[role=alert] {color:#a52828;margin-top:12px}
+@media(max-width:1000px){.layout{grid-template-columns:1fr}}
+@media(max-width:700px){.workspace{display:block}.queue{border-right:0}.queue button{padding:7px}.queue span{display:inline;margin-left:10px}nav{flex-wrap:wrap;gap:8px}nav small{width:100%}}
+
