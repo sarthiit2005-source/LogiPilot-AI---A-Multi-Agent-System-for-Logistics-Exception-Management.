@@ -18,17 +18,17 @@ Copy-Item .env.example .env
 Set `OPENAI_API_KEY` in `.env`. The default chat model is `gpt-4o-mini`. Build the semantic index before starting the services.
 
 ```powershell
-.\.venv\Scripts\python -m logiresolve.knowledge
+.\.venv\Scripts\python -m logipilot.knowledge
 ```
 
 Run each of the following commands in its own terminal from the project root. MCP servers start automatically when needed.
 
 ```powershell
-.\.venv\Scripts\python -m uvicorn logiresolve.specialist:app --host 127.0.0.1 --port 8011
+.\.venv\Scripts\python -m uvicorn logipilot.specialist:app --host 127.0.0.1 --port 8011
 ```
 
 ```powershell
-.\.venv\Scripts\python -m uvicorn logiresolve.api:app --host 127.0.0.1 --port 8000
+.\.venv\Scripts\python -m uvicorn logipilot.api:app --host 127.0.0.1 --port 8000
 ```
 
 ```powershell
@@ -49,12 +49,12 @@ Refresh the browser or restart the API to reopen the same case. Approving a tran
 
 ## Follow one request through the code
 
-1. [The API](logiresolve/api.py) accepts an operator question and opens a LangGraph thread keyed by shipment ID.
-2. [The investigator](logiresolve/agents.py) selects read-only tools on the [shipment MCP server](logiresolve/shipment_server.py). It can finish tracking enquiries itself.
-3. If the investigator requests a resolution, [the handoff client](logiresolve/handoff.py) discovers the specialist's skill and sends an A2A 0.3 JSON-RPC message. [The specialist service](logiresolve/specialist.py) runs a second LangChain agent with its own instructions and tools. Its structured reply contains a recommendation, alternatives, compensation findings, uncertainties and citations.
-4. [The search module](logiresolve/knowledge.py) embeds chunks from [20 synthetic documents](data/library.json) with LangChain's `OpenAIEmbeddings` and `text-embedding-3-small`. Chroma applies carrier, document type and dispatch-date filters, then returns up to four nearest chunks. The specialist writes the query, reads the excerpts and can refine its query if a clause is missing.
-5. [The carrier MCP server](logiresolve/carrier_server.py) supplies route, capacity, cost and deadline tools. [Business rules](logiresolve/business.py) calculate executable terms from the database and applicable contract.
-6. [The workflow](logiresolve/workflow.py) checkpoints the proposal, pauses with `interrupt()`, and resumes after a decision. The dashboard shows tool calls and source records from the completed turn.
+1. [The API](logipilot/api.py) accepts an operator question and opens a LangGraph thread keyed by shipment ID.
+2. [The investigator](logipilot/agents.py) selects read-only tools on the [shipment MCP server](logipilot/shipment_server.py). It can finish tracking enquiries itself.
+3. If the investigator requests a resolution, [the handoff client](logipilot/handoff.py) discovers the specialist's skill and sends an A2A 0.3 JSON-RPC message. [The specialist service](logipilot/specialist.py) runs a second LangChain agent with its own instructions and tools. Its structured reply contains a recommendation, alternatives, compensation findings, uncertainties and citations.
+4. [The search module](logipilot/knowledge.py) embeds chunks from [20 synthetic documents](data/library.json) with LangChain's `OpenAIEmbeddings` and `text-embedding-3-small`. Chroma applies carrier, document type and dispatch-date filters, then returns up to four nearest chunks. The specialist writes the query, reads the excerpts and can refine its query if a clause is missing.
+5. [The carrier MCP server](logipilot/carrier_server.py) supplies route, capacity, cost and deadline tools. [Business rules](logipilot/business.py) calculate executable terms from the database and applicable contract.
+6. [The workflow](logipilot/workflow.py) checkpoints the proposal, pauses with `interrupt()`, and resumes after a decision. The dashboard shows tool calls and source records from the completed turn.
 
 ## Six guardrails
 
