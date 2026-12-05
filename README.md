@@ -1,4 +1,4 @@
-# LogiResolve
+# LogiPilot
 
 A local logistics exception desk with two tool-calling agents. An operator selects a shipment, asks a question, inspects the evidence, and can approve a simulated reroute or damage claim. The demo clock is **8 January 2026, 12:00 IST** so scan ages and claim deadlines stay reproducible.
 
